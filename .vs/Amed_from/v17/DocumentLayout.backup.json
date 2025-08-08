@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Documents\\Vvisual Ornekleri\\AMED\\Amed_from\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA23191-D29A-48D2-92DC-92BFEFE17E57}|Amed_from\\Amed_from.csproj|c:\\users\\dell\\documents\\vvisual ornekleri\\amed\\amed_from\\amed_from\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFA23191-D29A-48D2-92DC-92BFEFE17E57}|Amed_from\\Amed_from.csproj|solutionrelative:amed_from\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFA23191-D29A-48D2-92DC-92BFEFE17E57}|Amed_from\\Amed_from.csproj|C:\\Users\\DELL\\Documents\\Vvisual Ornekleri\\AMED\\Amed_from\\amed_from\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CFA23191-D29A-48D2-92DC-92BFEFE17E57}|Amed_from\\Amed_from.csproj|solutionrelative:amed_from\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Documents\\Vvisual Ornekleri\\AMED\\Amed_from\\Amed_from\\Form1.cs",
+              "RelativeDocumentMoniker": "Amed_from\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Documents\\Vvisual Ornekleri\\AMED\\Amed_from\\Amed_from\\Form1.cs",
+              "RelativeToolTip": "Amed_from\\Form1.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAQwOsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T06:48:02.98Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Documents\\Vvisual Ornekleri\\AMED\\Amed_from\\Amed_from\\Form1.cs",
+              "RelativeDocumentMoniker": "Amed_from\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Documents\\Vvisual Ornekleri\\AMED\\Amed_from\\Amed_from\\Form1.cs [Design]",
+              "RelativeToolTip": "Amed_from\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T05:13:11.405Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

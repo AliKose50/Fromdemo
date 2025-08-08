@@ -1,0 +1,2 @@
+obj\Debug\net6.0-windows\Protos/Notification.cs \
+obj\Debug\net6.0-windows\Protos/NotificationGrpc.cs: Protos/notification.proto
